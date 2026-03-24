@@ -1,0 +1,81 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Katherine Quilodran</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #120018, #4b0f6b, #000000);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255,255,255,0.08);
+            border-radius: 18px;
+            padding: 40px 30px;
+        }
+        h1 {
+            color: #d9a7ff;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-weight: normal;
+            margin-top: 0;
+        }
+        .section {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 14px;
+        }
+        a {
+            color: #f3c6ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Portafolio Profesional</h1>
+        <h2>Katherine Quilodran Parra</h2>
+
+        <div class="section">
+            <h3>Sobre mí</h3>
+            <p>
+                Soy estudiante del área de Tecnologías de la Información, en formación como desarrolladora,
+                con interés en crear soluciones tecnológicas con impacto social.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>Proyecto destacado</h3>
+            <p>
+                <strong>MuVal – Mujer Valiente</strong><br>
+                Proyecto enfocado en el empoderamiento femenino a través de la tecnología.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>Mis perfiles</h3>
+            <p>
+                GitHub: <a href="https://github.com/kathequilodran-boop" target="_blank">Ver perfil</a>
+            </p>
+            <p>
+                LinkedIn: <a href="https://www.linkedin.com/in/katherine-quilodran-parra-b96203373/" target="_blank">Ver perfil</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
